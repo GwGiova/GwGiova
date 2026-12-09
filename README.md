@@ -5,6 +5,7 @@
 ![Monero](https://img.shields.io/badge/monero-%23FF6600.svg?style=for-the-badge&logo=monero&logoColor=white)
 ![Z Cash](https://img.shields.io/badge/Zcash-%23F4B728.svg?style=for-the-badge&logo=zcash&logoColor=white)
 ![Brave](https://img.shields.io/badge/Brave-%23FB542B.svg?style=for-the-badge&logo=Brave&logoColor=white)
+![Protonmail](https://img.shields.io/badge/ProtonMail-%238B89CC.svg?style=for-the-badge&logo=protonmail&logoColor=white)
 ![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
