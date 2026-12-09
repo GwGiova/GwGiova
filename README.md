@@ -1,16 +1,13 @@
-## Hi there 👋
-
-<!--
-**GwGiova/GwGiova** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Chess.com](https://img.shields.io/badge/Chess.com-%2381B64C.svg?style=for-the-badge&logo=chessdotcom&logoColor=white)
+![Bitcoin](https://img.shields.io/badge/bitcoin-%232F3134.svg?style=for-the-badge&logo=bitcoin&logoColor=white)
+![Bitcoin Cash](https://img.shields.io/badge/Bitcoin%20Cash-%230AC18E.svg?style=for-the-badge&logo=Bitcoin%20Cash&logoColor=white)
+![OpenSea](https://img.shields.io/badge/OpenSea-%232081E2.svg?style=for-the-badge&logo=opensea&logoColor=white)
+![Monero](https://img.shields.io/badge/monero-%23FF6600.svg?style=for-the-badge&logo=monero&logoColor=white)
+![Z Cash](https://img.shields.io/badge/Zcash-%23F4B728.svg?style=for-the-badge&logo=zcash&logoColor=white)
+![Brave](https://img.shields.io/badge/Brave-%23FB542B.svg?style=for-the-badge&logo=Brave&logoColor=white)
+![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/c%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![Linux Mint](https://img.shields.io/badge/Linux%20Mint-%2387CF3E.svg?style=for-the-badge&logo=Linux%20Mint&logoColor=white)
+![Tails](https://img.shields.io/badge/tails-%2356347C.svg?style=for-the-badge&logo=tails&logoColor=white)
